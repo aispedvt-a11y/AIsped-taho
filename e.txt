@@ -1,1 +1,12 @@
-https://github.com/aispedvt-a11y/AIsped-taho/releases/tag/latest
+title:	AIsped Taho - latest
+tag:	latest
+draft:	false
+prerelease:	false
+immutable:	false
+author:	github-actions[bot]
+created:	2026-12-05T18:03:18Z
+published:	2026-12-05T18:03:28Z
+url:	https://github.com/aispedvt-a11y/AIsped-taho/releases/tag/latest
+asset:	app-debug.apk
+--
+Debug build
