@@ -1,2 +1,2 @@
-MARKER=ic_tab_gauge
-SHA256=f52169e8ceb894ced00eeb9b5c07d0b3d5ddd93a03af0e7b80cb868c09210fd5
+MARKER=ic_gl_daily
+SHA256=a5aab658fc311568fdfbefef92bb03cf6cdfb21de0db38b86b963230d6244ef8
