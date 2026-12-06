@@ -52,7 +52,7 @@ jobs:
             git config user.email act@gh
             git config user.name bot
             git add app/src/main
-            git commit -m "Дизайн ai.studio 36/144: граф доби у стилі макета (рядки час/іконка/смуга/тривалість, зум, підсумки)"
+            git commit -m "Дизайн ai.studio 37/144: єдина кнопка з-єднання зі статус-кольором, компактний висновок, масштабування, фікс прапорців"
             git push "https://x-access-token:$T@github.com/aispedvt-a11y/mistral" HEAD:main
           fi
         env:
