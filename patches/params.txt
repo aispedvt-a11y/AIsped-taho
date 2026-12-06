@@ -1,2 +1,2 @@
-MARKER=ic_gl_daily
-SHA256=a5aab658fc311568fdfbefef92bb03cf6cdfb21de0db38b86b963230d6244ef8
+MARKER=heroClockNote2
+SHA256=c44075f0e93cf3b8ce78995ae4eca0b5f4a9777c3dff94b07524dfa82a2aa024
