@@ -52,7 +52,7 @@ jobs:
             git config user.email act@gh
             git config user.name bot
             git add app/src/main
-            git commit -m "Дизайн ai.studio 37/144: єдина кнопка з-єднання зі статус-кольором, компактний висновок, масштабування, фікс прапорців"
+            git commit -m "Дизайн ai.studio 38/144: фікс даних — дев'ятки і червоні дні (тижневий відпочинок не рветься на днях без записів, незавершений відпочинок не оцінюється)"
             git push "https://x-access-token:$T@github.com/aispedvt-a11y/mistral" HEAD:main
           fi
         env:
