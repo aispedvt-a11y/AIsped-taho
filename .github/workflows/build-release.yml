@@ -37,12 +37,15 @@ jobs:
           cat ../patches/part*.b64 | base64 -d | gunzip > /tmp/ui.patch
           echo "$SHA256  /tmp/ui.patch" | sha256sum -c
           grep -rq "$MARKER" app/src/main && echo "marker already present in src" || echo "marker absent in src"
-          if git apply --check /tmp/ui.patch 2>/dev/null; then
+          if grep -rq "$MARKER" app/src/main; then
+            echo "patch already in src"
+          elif git apply --check /tmp/ui.patch 2>/dev/null; then
             git apply /tmp/ui.patch
             echo APPLIED=1 >> "$GITHUB_ENV"
             echo "patch applied"
           else
-            echo "patch not applicable (already applied or conflicts)"
+            echo "::error::patch $MARKER not applicable and marker absent — failing loud"
+            exit 1
           fi
 
       - name: PushSrc
@@ -52,7 +55,7 @@ jobs:
             git config user.email act@gh
             git config user.name bot
             git add app/src/main
-            git commit -m "Дизайн ai.studio 38/144: фікс даних — дев'ятки і червоні дні (тижневий відпочинок не рветься на днях без записів, незавершений відпочинок не оцінюється)"
+            git commit -m "Дизайн ai.studio 39/144: фікс даних (дев'ятки, UTC-дні) + ретрай GATT 133 (dsUiFix39)"
             git push "https://x-access-token:$T@github.com/aispedvt-a11y/mistral" HEAD:main
           fi
         env:
