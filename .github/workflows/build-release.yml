@@ -55,7 +55,7 @@ jobs:
             git config user.email act@gh
             git config user.name bot
             git add app/src/main
-            git commit -m "Дизайн ai.studio 42/144: автоматичне оновлення від часу встановлення APK (dsUiFix42)"
+            git commit -m "Дизайн ai.studio 43/144: оновлення з приватного репозиторію через токен користувача (dsUiFix43)"
             git push "https://x-access-token:$T@github.com/aispedvt-a11y/mistral" HEAD:main
           fi
         env:
