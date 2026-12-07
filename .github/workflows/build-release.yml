@@ -55,7 +55,7 @@ jobs:
             git config user.email act@gh
             git config user.name bot
             git add app/src/main
-            git commit -m "Дизайн ai.studio 40/144: кнопка вигрузки діагностики в приватний репозиторій (dsUiFix40)"
+            git commit -m "Дизайн ai.studio 41/144: діагностика (.ddd/лог) в окрему гілку mistral:diag (dsUiFix41)"
             git push "https://x-access-token:$T@github.com/aispedvt-a11y/mistral" HEAD:main
           fi
         env:
