@@ -55,7 +55,7 @@ jobs:
             git config user.email act@gh
             git config user.name bot
             git add -A
-            git commit -m "Дизайн ai.studio 48/144: незавершена доба = доба моменту зчитування карти (dsUiFix48)"
+            git commit -m "Дизайн ai.studio 49/144: пакунок 49-50 — окремі кнопки .ddd/лог + час збірки на екрані (dsUiFix49)"
             git push "https://x-access-token:$T@github.com/aispedvt-a11y/mistral" HEAD:main
           fi
         env:
