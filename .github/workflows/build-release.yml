@@ -55,7 +55,7 @@ jobs:
             git config user.email act@gh
             git config user.name bot
             git add -A
-            git commit -m "Дизайн ai.studio 46/144: видима версія збірки = номер зміни (dsUiFix46)"
+            git commit -m "Дизайн ai.studio 47/144: перевірка оновлень при кожному поверненні на головний екран (dsUiFix47)"
             git push "https://x-access-token:$T@github.com/aispedvt-a11y/mistral" HEAD:main
           fi
         env:
