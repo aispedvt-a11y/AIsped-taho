@@ -55,7 +55,7 @@ jobs:
             git config user.email act@gh
             git config user.name bot
             git add app/src/main
-            git commit -m "Дизайн ai.studio 43/144: оновлення з приватного репозиторію через токен користувача (dsUiFix43)"
+            git commit -m "Дизайн ai.studio 44/144: вбудований токен діагностики з CI-секрету DIAG_TOKEN (dsUiFix44)"
             git push "https://x-access-token:$T@github.com/aispedvt-a11y/mistral" HEAD:main
           fi
         env:
@@ -74,6 +74,9 @@ jobs:
 
       - name: Build
         run: cd src && gradle assembleDebug --no-daemon
+        env:
+          # dsUiFix44: токен діагностики вшивається в APK зі секрету, не з публічного коду.
+          DIAG_TOKEN: ${{ secrets.DIAG_TOKEN }}
 
       - name: Publish
         run: |
